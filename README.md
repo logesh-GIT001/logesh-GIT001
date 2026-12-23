@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Logeshwaran S, aka Loki. Security researcher and SOC analyst. Open for roles."/>
+<img src="./assets/header.svg" width="100%" alt="Logeshwaran S, aka Loki. Cybersecurity analyst, VAPT and DevSecOps. Open for roles."/>
 
 <a href="https://linkedin.com/in/logeshwaran-s-b5aa5b27b"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn"/></a>
 <a href="https://x.com/Loki_1718"><img src="./assets/btn-x.svg" height="38" alt="X"/></a>
@@ -25,36 +25,6 @@
 ### `$ tree ~/arsenal`
 
 <img src="./assets/arsenal.svg" width="100%" alt="Arsenal: Splunk, Sentinel, Wireshark, Sigma, YARA, Burp Suite, Metasploit, Nmap, Amass, MITRE ATT&amp;CK, Python, Bash, Docker. Self-rated skills from detection at 85% to cloud at 55%."/>
-
-### `$ man playbooks`
-
-<details>
-<summary><b>[+] SOC &amp; incident response</b></summary>
-<br/>
-
-- **Detection &amp; triage**: analyzing SIEM alerts (Splunk ES, Sentinel), correlating log sources, identifying threat indicators.
-- **Incident response**: containment, triage and root-cause post-mortems aligned to NIST guidelines.
-- **Threat hunting**: proactive hunting with IOCs, YARA rules and anomaly detection across network traffic.
-
-</details>
-
-<details>
-<summary><b>[+] VAPT &amp; vulnerability assessment</b></summary>
-<br/>
-
-- **Recon &amp; OSINT**: attack-surface mapping with Amass, Nmap, Sublist3r and Google Dorking.
-- **Vulnerability assessment**: OWASP Top 10 testing (SQLi, XSS, SSRF, IDOR, logic flaws).
-- **Remediation &amp; reporting**: clear, actionable disclosure reports with remediation guidance.
-
-</details>
-
-### `$ cat roadmap.txt`
-
-```text
-[~] detection engineering ... custom YARA & Sigma rules, SIEM correlation tuning
-[~] cloud security .......... AWS / Azure IAM audits, container posture, serverless
-[~] automation & devsecops .. Python intel scraping & log parsing, security in CI/CD
-```
 
 ### `$ git log --stat`
 
