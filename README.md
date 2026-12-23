@@ -17,9 +17,9 @@
 
 <img src="./assets/arsenal.svg" width="100%" alt="Arsenal: Splunk, Sentinel, Wireshark, Sigma, YARA, Burp Suite, Metasploit, Nmap, Amass, MITRE ATT&amp;CK, Python, Bash, Docker. Self-rated skills from detection at 85% to cloud at 55%."/>
 
-### `$ ./event_horizon`
+### `$ ./loki --mode hunt`
 
-<img src="./assets/event-horizon.svg" width="100%" alt="Animated ASCII black hole with a glowing accretion disk. Bugs go in. Nothing gets out."/>
+<img src="./assets/hacker.svg" width="100%" alt="Animated ASCII hooded hacker with glowing red eyes behind a laptop. Break it, report it, fix it."/>
 
 ### `$ git log --stat`
 
