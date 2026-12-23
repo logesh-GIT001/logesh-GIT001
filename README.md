@@ -13,18 +13,13 @@
 
 <img src="./assets/hall-of-fame.svg" width="100%" alt="Hall of fame: NASA, ESA, Lenovo. Also acknowledged by Google Android VRP, NVIDIA PSIRT, CERT-In, University of Illinois, Vyro.ai and UrbanPiper."/>
 
-### `$ ls ~/projects`
-
-| repo | what it does |
-| :--- | :--- |
-| [**Smart-SOC**](https://github.com/logesh-GIT001/Smart-SOC) | ML alert triage that explains itself: XGBoost classifier with SHAP explanations |
-| [**scriptsnoop**](https://github.com/logesh-GIT001/scriptsnoop) | Lightweight static scanner for dangerous code patterns |
-| [**signal-flare**](https://github.com/logesh-GIT001/signal-flare) | Honeytoken credentials that confirm post-exploitation activity |
-| [**smart-soc-devsecops**](https://github.com/logesh-GIT001/smart-soc-devsecops) | Security-gated pipeline: Bandit, pytest, Docker, Trivy, Compose |
-
 ### `$ tree ~/arsenal`
 
 <img src="./assets/arsenal.svg" width="100%" alt="Arsenal: Splunk, Sentinel, Wireshark, Sigma, YARA, Burp Suite, Metasploit, Nmap, Amass, MITRE ATT&amp;CK, Python, Bash, Docker. Self-rated skills from detection at 85% to cloud at 55%."/>
+
+### `$ ./event_horizon`
+
+<img src="./assets/event-horizon.svg" width="100%" alt="Animated ASCII black hole with a glowing accretion disk. Bugs go in. Nothing gets out."/>
 
 ### `$ git log --stat`
 
